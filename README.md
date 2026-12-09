@@ -42,7 +42,7 @@ I am the founder of **MAKE Ent Studio**, where I develop software products acros
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=fff)
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=fff)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=fff)
-![Gemini](https://img.shields.io/badge(Gemini)-8E75B2?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=fff)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 ![Deepgram](https://img.shields.io/badge/Deepgram-13EF93?style=flat-square&logoColor=000)
 
