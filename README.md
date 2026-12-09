@@ -4,7 +4,7 @@ I engineer **backend systems, AI applications, developer tools, and infrastructu
 
 I am the founder of **MAKE Ent Studio**, where I develop software products across AI, browser technology, desktop applications, and web infrastructure. I also maintain independent engineering projects that explore systems programming, application security, and software reliability.
 
-[Portfolio](https://makeent.netlify.app) · [LinkedIn](https://www.linkedin.com/in/scarsmask) · [GitHub](https://github.com/muyaallan)
+[Portfolio](https://makeent.netlify.app) · [LinkedIn](https://www.linkedin.com/in/copy-proof-tools-99318b449/) · [GitHub](https://github.com/muyaallan)
 
 ---
 
@@ -91,7 +91,7 @@ I also develop private AI-assisted desktop and web applications, browser product
 ## Connect
 
 - **Portfolio:** [makeent.netlify.app](https://makeent.netlify.app)
-- **LinkedIn:** [linkedin.com/in/scarsmask](https://www.linkedin.com/in/scarsmask)
+- **LinkedIn:** [linkedin.com/in/copy-proof-tools-99318b449](https://www.linkedin.com/in/copy-proof-tools-99318b449/)
 - **GitHub:** [github.com/muyaallan](https://github.com/muyaallan)
 
 I am interested in technically challenging problems involving systems, infrastructure, AI, and practical software engineering.
