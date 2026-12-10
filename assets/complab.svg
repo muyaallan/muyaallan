@@ -1,0 +1,16 @@
+<svg width="100%" viewBox="0 0 690 690" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>CompLab Fusion Builder logo</title>
+  <desc>Green isometric cube on a dark background</desc>
+  <rect width="680" height="680" rx="120" fill="#0d1b1a"/>
+  <g transform="translate(340, 320)">
+    <polygon points="0,-170 160,-85 0,0 -160,-85" fill="#2dd4a8"/>
+    <polygon points="-160,-85 0,0 0,170 -160,85" fill="#1a7a60"/>
+    <polygon points="160,-85 0,0 0,170 160,85" fill="#0f5040"/>
+    <polyline points="0,-170 160,-85 160,85 0,170 -160,85 -160,-85 0,-170" fill="none" stroke="#4fffc8" stroke-width="1.5"/>
+    <line x1="0" y1="-170" x2="0" y2="0" stroke="#4fffc8" stroke-width="1.5"/>
+    <line x1="160" y1="-85" x2="0" y2="0" stroke="#4fffc8" stroke-width="1.5"/>
+    <line x1="-160" y1="-85" x2="0" y2="0" stroke="#4fffc8" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0" y2="170" stroke="#4fffc8" stroke-width="1.5"/>
+    <polyline points="0,-170 160,-85 0,0 -160,-85 0,-170" fill="none" stroke="#73ffb8" stroke-width="2.5" opacity="0.7"/>
+  </g>
+</svg>
