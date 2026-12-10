@@ -11,7 +11,7 @@ Building dependable software across backend infrastructure, AI applications, dev
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/muyaallan/IroncladTrade/main/public/assets/images/bot-builder-tour.webp" alt="IroncladTrade visual strategy builder" width="100%" />
+  <img src="https://qqhncavvhkdqzpfudzoy.supabase.co/storage/v1/object/public/MAKE%20ENT%20STUDIO/Gemini_Generated_Image_esboveesboveesbo.jpeg" alt="Allan Muya Wangechi — Software Engineer, AI Engineer and Technical Founder" width="100%" />
 </p>
 
 ---
@@ -173,7 +173,8 @@ I build and maintain products through **MAKE Ent Studio**. The following are pro
   <tr>
     <td align="center" width="33%">
       <a href="https://makeent.netlify.app">
-        <strong>MAKE Ent Studio</strong>
+        <img src="https://qqhncavvhkdqzpfudzoy.supabase.co/storage/v1/object/public/branding/90844b5b-ee73-468b-91d9-14e5207365af_removalai_preview.png" width="110" alt="MAKE Ent Studio logo" />
+        <br /><strong>MAKE Ent Studio</strong>
       </a>
       <p><sub>Independent software studio</sub></p>
       <p>Product engineering across AI, browser technology, desktop software, and web infrastructure.</p>
@@ -209,6 +210,17 @@ I build and maintain products through **MAKE Ent Studio**. The following are pro
       <a href="https://github.com/muyaallan/IroncladTrade"><strong>IroncladTrade</strong></a>
       <p><sub>Visual strategy automation</sub></p>
     </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/muyaallan/CompLab">
+        <img src="https://raw.githubusercontent.com/muyaallan/muyaallan/main/assets/complab.svg" width="64" alt="CompLab logo" />
+        <br /><strong>CompLab</strong>
+      </a>
+      <p><sub>Visual computing & creative tooling</sub></p>
+    </td>
+    <td width="33%"></td>
+    <td width="33%"></td>
   </tr>
 </table>
 
