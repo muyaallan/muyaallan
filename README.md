@@ -82,7 +82,7 @@ The badges represent tools and technologies I've worked with across independent 
     </td>
     <td width="50%" valign="top">
       <p align="center"><img src="https://img.shields.io/badge/JOB%20APPLICATION%20BOT-AI%20AUTOMATION-2563EB?style=for-the-badge" alt="Job Application Bot project mark" /></p>
-      <h3><a href="https://github.com/muyaallan/job-application-bot">Job Application Bot</a></h3>
+      <h3><a href="https://github.com/Job-Application-Bot/job-application-bot">Job Application Bot</a></h3>
       <p><strong>Python · LLM-assisted automation</strong></p>
       <p>Job discovery and application assistance, including job-fit evaluation against candidate profiles and AI-assisted application materials. Automated submission is dry-run by default.</p>
     </td>
@@ -117,13 +117,13 @@ The badges represent tools and technologies I've worked with across independent 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/muyaallan/jobmatch"><img src="https://raw.githubusercontent.com/muyaallan/jobmatch/main/public/android-chrome-512x512.png" alt="JobMatch logo" width="96" /></a>
-      <h3><a href="https://github.com/muyaallan/jobmatch">JobMatch</a></h3>
+      <p align="center"><img src="assets/jobmatch.png" alt="JobMatch logo" width="88" /></p>
+      <h3>JobMatch</h3>
       <p><strong>Next.js · TypeScript · Job matching</strong></p>
       <p>A job-matching application designed to connect candidate profiles and preferences with relevant job listings and application workflows.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://copyprooftools.dev"><img src="https://raw.githubusercontent.com/muyaallan/Copy-proof-tools/main/icons/icon128.png" alt="Copy-Proof Tools logo" width="96" /></a>
+      <p align="center"><a href="https://copyprooftools.dev"><img src="assets/copy-proof-tools.png" alt="Copy-Proof Tools logo" width="88" /></a></p>
       <h3><a href="https://copyprooftools.dev">Copy-Proof Tools</a></h3>
       <p><strong>Browser extension · Web productivity</strong></p>
       <p>A browser productivity toolkit for capturing, extracting, and working with web content, including full-page and inner-scroll screenshots.</p>
@@ -131,14 +131,14 @@ The badges represent tools and technologies I've worked with across independent 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/muyaallan/OnCue"><img src="https://raw.githubusercontent.com/muyaallan/OnCue/main/extension/assets/icon-128.png" alt="rabbitrr logo" width="88" /></a></p>
-      <h3><a href="https://github.com/muyaallan/OnCue">rabbitrr (formerly OnCue)</a></h3>
+      <p align="center"><img src="assets/rabbitrr.png" alt="rabbitrr logo" width="88" /></p>
+      <h3>rabbitrr (formerly OnCue)</h3>
       <p><strong>AI assistant · Desktop · Workflow support</strong></p>
       <p>An AI-assisted workflow companion integrating language models, speech services, and desktop interaction.</p>
     </td>
     <td width="50%" valign="top">
       <p align="center"><img src="https://img.shields.io/badge/COMPLAB-CREATIVE%20TECH-111827?style=for-the-badge" alt="CompLab project mark" /></p>
-      <h3><a href="https://github.com/muyaallan/CompLab">CompLab</a></h3>
+      <h3><a href="https://complabplugins.netlify.app">CompLab</a></h3>
       <p><strong>Creative technology · Computing</strong></p>
       <p>A MAKE Ent Studio project exploring visual computing and creative software tools.</p>
     </td>
