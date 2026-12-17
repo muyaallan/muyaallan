@@ -111,6 +111,7 @@ The badges represent tools and technologies I've worked with across independent 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/muyaallan/jobmatch"><img src="https://raw.githubusercontent.com/muyaallan/jobmatch/main/public/android-chrome-512x512.png" alt="JobMatch logo" width="88" /></a></p>
       <h3><a href="https://github.com/muyaallan/jobmatch">JobMatch</a></h3>
       <p><strong>Next.js · TypeScript · Job matching</strong></p>
       <p>A job-matching application designed to connect candidate profiles and preferences with relevant job listings and application workflows.</p>
