@@ -75,11 +75,13 @@ The badges represent tools and technologies I've worked with across independent 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <p align="center"><img src="https://img.shields.io/badge/kv--task-C11%20SYSTEMS-263238?style=for-the-badge" alt="kv-task project mark" /></p>
       <h3><a href="https://github.com/muyaallan/kv-task">kv-task</a></h3>
       <p><strong>C11 · Storage systems · Reliability</strong></p>
       <p>An engineering task and test harness for a bounded-memory key-value store, focused on crash consistency, corruption detection, serializable transactions, and concurrency.</p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><img src="https://img.shields.io/badge/JOB%20APPLICATION%20BOT-AI%20AUTOMATION-2563EB?style=for-the-badge" alt="Job Application Bot project mark" /></p>
       <h3><a href="https://github.com/muyaallan/job-application-bot">Job Application Bot</a></h3>
       <p><strong>Python · LLM-assisted automation</strong></p>
       <p>Job discovery and application assistance, including job-fit evaluation against candidate profiles and AI-assisted application materials. Automated submission is dry-run by default.</p>
@@ -87,11 +89,13 @@ The badges represent tools and technologies I've worked with across independent 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <p align="center"><img src="https://img.shields.io/badge/PRIVATE%20PROXY-MANAGER-0F766E?style=for-the-badge" alt="Private Proxy Manager project mark" /></p>
       <h3><a href="https://github.com/muyaallan/private-proxy-extension">Private Proxy Manager</a></h3>
       <p><strong>Chrome · Manifest V3 · TypeScript</strong></p>
       <p>A browser extension for authenticated HTTP proxy routing and independent tracker blocking through Chrome's declarative network rules.</p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><img src="https://img.shields.io/badge/TYPLY-TYPING%20TOOLKIT-7C3AED?style=for-the-badge" alt="Typly project mark" /></p>
       <h3><a href="https://github.com/muyaallan/Typly">Typly</a></h3>
       <p><strong>Python · Electron/Desktop · Next.js</strong></p>
       <p>A two-part typing toolkit combining a local Python desktop application with a hosted document workspace for editing and JSON, YAML, and Markdown validation.</p>
@@ -99,11 +103,13 @@ The badges represent tools and technologies I've worked with across independent 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <p align="center"><img src="https://img.shields.io/badge/SCARAMOUCH1-PERSONA%20API-334155?style=for-the-badge" alt="Scaramouch1 project mark" /></p>
       <h3><a href="https://github.com/muyaallan/Scaramouch1">Scaramouch1</a></h3>
       <p><strong>Collaborative project · Node.js · Persona · Supabase</strong></p>
       <p>A Node.js API proxy and webhook handler for Persona identity verification. My contribution focused on backend/API integration, inquiry orchestration, session-token authentication, HMAC webhook verification, Supabase persistence, CORS controls, and retry handling.</p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/muyaallan/IroncladTrade"><img src="https://raw.githubusercontent.com/muyaallan/IroncladTrade/main/public/logo.png" alt="IroncladTrade logo" width="88" /></a></p>
       <h3><a href="https://github.com/muyaallan/IroncladTrade">IroncladTrade</a></h3>
       <p><strong>Visual bot builder · Deriv WebSocket API</strong></p>
       <p>A visual strategy builder for the Deriv API, using Blockly for drag-and-drop strategy construction and Deriv's charting and WebSocket services for market interaction.</p>
@@ -117,6 +123,7 @@ The badges represent tools and technologies I've worked with across independent 
       <p>A job-matching application designed to connect candidate profiles and preferences with relevant job listings and application workflows.</p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><a href="https://copyprooftools.dev"><img src="https://raw.githubusercontent.com/muyaallan/Copy-Proof-Tools/main/icons/icon128.png" alt="Copy-Proof Tools logo" width="88" /></a></p>
       <h3><a href="https://copyprooftools.dev">Copy-Proof Tools</a></h3>
       <p><strong>Browser extension · Web productivity</strong></p>
       <p>A browser productivity toolkit for capturing, extracting, and working with web content, including full-page and inner-scroll screenshots.</p>
@@ -124,11 +131,13 @@ The badges represent tools and technologies I've worked with across independent 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/muyaallan/OnCue">OnCue</a></h3>
+      <p align="center"><a href="https://github.com/muyaallan/OnCue"><img src="https://raw.githubusercontent.com/muyaallan/OnCue/main/extension/assets/icon-128.png" alt="rabbitrr logo" width="88" /></a></p>
+      <h3><a href="https://github.com/muyaallan/OnCue">rabbitrr (formerly OnCue)</a></h3>
       <p><strong>AI assistant · Desktop · Workflow support</strong></p>
       <p>An AI-assisted workflow companion integrating language models, speech services, and desktop interaction.</p>
     </td>
     <td width="50%" valign="top">
+      <p align="center"><img src="https://img.shields.io/badge/COMPLAB-CREATIVE%20TECH-111827?style=for-the-badge" alt="CompLab project mark" /></p>
       <h3><a href="https://github.com/muyaallan/CompLab">CompLab</a></h3>
       <p><strong>Creative technology · Computing</strong></p>
       <p>A MAKE Ent Studio project exploring visual computing and creative software tools.</p>
