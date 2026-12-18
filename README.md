@@ -11,7 +11,7 @@ I build web, desktop, and browser software from architecture to release. As foun
 </div>
 
 <p align="center">
-  <img src="https://qqhncavvhkdqzpfudzoy.supabase.co/storage/v1/object/public/MAKE%20ENT%20STUDIO/Gemini_Generated_Image_esboveesboveesbo.jpeg" alt="Allan Muya Wangechi — Software Engineer and Technical Founder" width="100%" />
+  <img src="https://qqhncavvhkdqzpfudzoy.supabase.co/storage/v1/object/public/MAKE%20ENT%20STUDIO/readme.png" alt="Allan Muya Wangechi — Software Engineer and Technical Founder" width="100%" />
 </p>
 
 ---
