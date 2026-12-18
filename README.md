@@ -2,23 +2,23 @@
 
 # Muya Allan
 
-**Software Engineer · AI Engineer · Backend & Systems Engineering · Technical Founder**
+**Creative Technologist**
 
-I build web, desktop, and browser software from architecture to release. As founder of **MAKE Ent Studio**, I work mainly on backend services, AI-assisted applications, browser extensions, and automation. I'm open to remote and contract engineering roles.
+I work across software, AI, creative tools, and digital experiences. My projects move between backend systems, browser and desktop applications, automation, and visual production. As founder of **MAKE Ent Studio**, I take ideas from concept through engineering and release. I use titles as shorthand, not boundaries.
 
 [Portfolio](https://makeent.netlify.app) · [LinkedIn](https://www.linkedin.com/in/copy-proof-tools-99318b449/) · [GitHub](https://github.com/muyaallan)
 
 </div>
 
 <p align="center">
-  <img src="https://qqhncavvhkdqzpfudzoy.supabase.co/storage/v1/object/public/MAKE%20ENT%20STUDIO/readme.png" alt="Allan Muya Wangechi — Software Engineer and Technical Founder" width="100%" />
+  <img src="https://qqhncavvhkdqzpfudzoy.supabase.co/storage/v1/object/public/MAKE%20ENT%20STUDIO/readme.png" alt="Allan Muya Wangechi — Creative Technologist" width="100%" />
 </p>
 
 ---
 
 ## Engineering focus
 
-My work covers backend architecture, API design, authentication, data persistence, webhooks, AI and model integrations, browser and desktop applications, and automation. I take products through technical discovery, implementation, integration, testing, and deployment, with an emphasis on maintainability, data integrity, security, and reliable system behavior.
+My work covers backend architecture, API design, authentication, data persistence, webhooks, AI and model integrations, browser and desktop applications, automation, and creative software. I take products through technical discovery, implementation, integration, testing, and deployment, with an emphasis on maintainability, data integrity, security, and reliable system behavior.
 
 ## Technology
 
@@ -153,7 +153,7 @@ The badges represent tools and technologies I've worked with across independent 
 
 ## Collaboration
 
-I'm interested in remote and contract engineering opportunities involving backend systems, AI applications, browser and desktop software, and developer tooling.
+I'm interested in projects and collaborations involving software, AI applications, browser and desktop software, creative tooling, and digital experiences.
 
 For professional enquiries, connect through [LinkedIn](https://www.linkedin.com/in/copy-proof-tools-99318b449/) or visit my [portfolio](https://makeent.netlify.app).
 
