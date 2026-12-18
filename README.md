@@ -1,6 +1,6 @@
 <div align="center">
 
-# Allan Muya Wangechi
+# Muya Allan
 
 **Software Engineer · AI Engineer · Backend & Systems Engineering · Technical Founder**
 
